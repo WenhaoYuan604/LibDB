@@ -119,9 +119,3 @@ check and is not exposed by this script.
 access PMEM, tune CPU/NUMA, or run an experiment matrix. Fresh runs require
 appropriately prepared disposable storage. Results and combined stdout/stderr
 are saved with unique names under `RESULT_DIR`. Use `--help` for all options.
-
-## Licensing
-
-No project license has been specified. The shared YCSB material retains its
-[license](../artifact/ycsb/LICENSE-YCSB.txt) and
-[third-party notice](../artifact/ycsb/NOTICE.txt).
