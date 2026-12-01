@@ -120,15 +120,7 @@ access PMEM, tune CPU/NUMA, or run an experiment matrix. Fresh runs require
 appropriately prepared disposable storage. Results and combined stdout/stderr
 are saved with unique names under `RESULT_DIR`. Use `--help` for all options.
 
-## Limitations and licensing
-
-This is an experimental implementation. WAL supports PUT records; DELETE is
-unsupported with WAL and is not recoverable. Recovery requires the current WAL
-format and compatible layout. The format cannot reliably identify every stale
-record or torn write. Recovery of GC-migrated records that have lost their
-persistent copy remains a limitation; full scanning does not remove it.
-Flush padding is cleared before reuse, but existing SSD contents are not repaired
-automatically. Recovery tests do not establish power-loss safety for all paths.
+## Licensing
 
 No project license has been specified. The shared YCSB material retains its
 [license](../artifact/ycsb/LICENSE-YCSB.txt) and
